@@ -1,0 +1,167 @@
+﻿@model MiniProjects.ViewComponents.ProductVMVC
+
+
+<section id="popular-books" class="bookshelf py-5 my-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+
+                <div class="section-header align-center">
+                    <div class="title">
+                        <span>Some quality items</span>
+                    </div>
+                    <h2 class="section-title">Popular Books</h2>
+                </div>
+
+                <ul class="tabs">
+                    <li data-tab-target="#all-genre" class="active tab">All Genre</li>
+                    <li data-tab-target="#business" class="tab">Business</li>
+                    <li data-tab-target="#technology" class="tab">Technology</li>
+                    <li data-tab-target="#romantic" class="tab">Romantic</li>
+                    <li data-tab-target="#adventure" class="tab">Adventure</li>
+                    <li data-tab-target="#fictional" class="tab">Fictional</li>
+                </ul>
+
+                <div class="tab-content">
+
+                    <!-- ALL GENRE -->
+                    <div id="all-genre" data-tab-content class="active">
+                        <div class="row">
+                            @foreach (var book in Model.Products)
+                            {
+                                <div class="col-md-3 mb-4">
+                                    <div class="product-item">
+                                        <figure class="product-style">
+                                            <img src="~/assets/images/@book.Image"
+                                                 alt="@book.Name"
+                                                 class="product-item">
+                                            <button type="button" class="add-to-cart">
+                                                Add to Cart
+                                            </button>
+                                        </figure>
+                                        <figcaption>
+                                            <h3>@book.Name</h3>
+                                            <span>@book.Author</span>
+                                            <div class="item-price">$ @book.Price</div>
+                                        </figcaption>
+                                    </div>
+                                </div>
+                            }
+                        </div>
+                    </div>
+
+                    <!-- BUSINESS -->
+                    <div id="business" data-tab-content>
+                        <div class="row">
+                            @foreach (var book in Model.Products.Where(x => x.CategoryId == 2))
+                            {
+                                <div class="col-md-3 mb-4">
+                                    <div class="product-item">
+                                        <figure class="product-style">
+                                            <img src="~/assets/images/@book.Image" alt="@book.Name" class="product-item">
+                                            <button type="button" class="add-to-cart">Add to Cart</button>
+                                        </figure>
+                                        <figcaption>
+                                            <h3>@book.Name</h3>
+                                            <span>@book.Author</span>
+                                            <div class="item-price">$ @book.Price</div>
+                                        </figcaption>
+                                    </div>
+                                </div>
+                            }
+                        </div>
+                    </div>
+
+                    <!-- TECHNOLOGY -->
+                    <div id="technology" data-tab-content>
+                        <div class="row">
+                            @foreach (var book in Model.Products.Where(x => x.CategoryId == 3))
+                            {
+                                <div class="col-md-3 mb-4">
+                                    <div class="product-item">
+                                        <figure class="product-style">
+                                            <img src="~/assets/images/@book.Image" alt="@book.Name" class="product-item">
+                                            <button type="button" class="add-to-cart">Add to Cart</button>
+                                        </figure>
+                                        <figcaption>
+                                            <h3>@book.Name</h3>
+                                            <span>@book.Author</span>
+                                            <div class="item-price">$ @book.Price</div>
+                                        </figcaption>
+                                    </div>
+                                </div>
+                            }
+                        </div>
+                    </div>
+
+                    <!-- ROMANTIC -->
+                    <div id="romantic" data-tab-content>
+                        <div class="row">
+                            @foreach (var book in Model.Products.Where(x => x.CategoryId == 4))
+                            {
+                                <div class="col-md-3 mb-4">
+                                    <div class="product-item">
+                                        <figure class="product-style">
+                                            <img src="~/assets/images/@book.Image" alt="@book.Name" class="product-item">
+                                            <button type="button" class="add-to-cart">Add to Cart</button>
+                                        </figure>
+                                        <figcaption>
+                                            <h3>@book.Name</h3>
+                                            <span>@book.Author</span>
+                                            <div class="item-price">$ @book.Price</div>
+                                        </figcaption>
+                                    </div>
+                                </div>
+                            }
+                        </div>
+                    </div>
+
+                    <!-- ADVENTURE -->
+                    <div id="adventure" data-tab-content>
+                        <div class="row">
+                            @foreach (var book in Model.Products.Where(x => x.CategoryId == 5))
+                            {
+                                <div class="col-md-3 mb-4">
+                                    <div class="product-item">
+                                        <figure class="product-style">
+                                            <img src="~/assets/images/@book.Image" alt="@book.Name" class="product-item">
+                                            <button type="button" class="add-to-cart">Add to Cart</button>
+                                        </figure>
+                                        <figcaption>
+                                            <h3>@book.Name</h3>
+                                            <span>@book.Author</span>
+                                            <div class="item-price">$ @book.Price</div>
+                                        </figcaption>
+                                    </div>
+                                </div>
+                            }
+                        </div>
+                    </div>
+
+                    <!-- FICTIONAL -->
+                    <div id="fictional" data-tab-content>
+                        <div class="row">
+                            @foreach (var book in Model.Products.Where(x => x.CategoryId == 6))
+                            {
+                                <div class="col-md-3 mb-4">
+                                    <div class="product-item">
+                                        <figure class="product-style">
+                                            <img src="~/assets/images/@book.Image" alt="@book.Name" class="product-item">
+                                            <button type="button" class="add-to-cart">Add to Cart</button>
+                                        </figure>
+                                        <figcaption>
+                                            <h3>@book.Name</h3>
+                                            <span>@book.Author</span>
+                                            <div class="item-price">$ @book.Price</div>
+                                        </figcaption>
+                                    </div>
+                                </div>
+                            }
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

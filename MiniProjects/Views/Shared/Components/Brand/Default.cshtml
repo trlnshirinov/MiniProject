@@ -1,0 +1,12 @@
+﻿@model BrandVMVC
+
+<section id="client-holder">
+    <div class="container">
+        <div class="grid">
+            @foreach (var item in Model.Brands)
+            {
+                <img src="~/assets/images/@item.Image" alt="brand" />
+            }
+        </div>
+    </div>
+</section>
