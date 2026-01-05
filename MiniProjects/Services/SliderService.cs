@@ -24,5 +24,17 @@ namespace MiniProjects.Services
                 .ToListAsync();
             return sliders;
         }
+        public async Task<IEnumerable<SliderVM>> GetAllAdminAsync()
+        {
+            IEnumerable<SliderVM> sliders = await _context.Sliders
+               .Select(s => new SliderVM
+               {
+                   Title = s.Title,
+                   Description = s.Description,
+                   Image = s.Image
+               }).ToListAsync();
+            return sliders;
+
+        }
     }
 }

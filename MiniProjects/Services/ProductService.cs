@@ -28,5 +28,18 @@ namespace MiniProjects.Services
             return products;
 
         }
+        public async Task<IEnumerable<ProductVM>> GetAllAdminAsync()
+        {
+            IEnumerable<ProductVM> books = await _context.Products
+               .Select(b => new ProductVM
+               {
+                   Id = b.Id,
+                   BookName = b.Name,
+                   Author = b.Author,
+                   Price = b.Price,
+                   Image = b.ProductImages!.FirstOrDefault(m => m.IsMain).Image,
+               }).ToListAsync();
+            return books;
+        }
     }
 }

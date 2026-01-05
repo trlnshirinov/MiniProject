@@ -1,274 +1,330 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\acern\\source\\repos\\MiniProjects\\",
+  "WorkspaceRootPath": "C:\\Users\\acern\\Desktop\\MiniProjects\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\areas\\admin\\controllers\\offercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\areas\\admin\\controllers\\offercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Migrations\\20260104195301_CreateOfferTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MiniProjects\\Migrations\\20260104195301_CreateOfferTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\areas\\admin\\views\\offer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\areas\\admin\\views\\offer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\views\\shared\\components\\offer\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\views\\shared\\components\\offer\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\areas\\admin\\views\\featured\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\areas\\admin\\views\\featured\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\areas\\admin\\controllers\\slidercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\areas\\admin\\controllers\\slidercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\viewcomponents\\offerviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewcomponents\\offerviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\areas\\admin\\views\\slider\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\areas\\admin\\views\\slider\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\services\\offerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\services\\offerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\services\\interfaces\\iofferservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\services\\interfaces\\iofferservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\viewmodels\\offer\\offervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewmodels\\offer\\offervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\viewmodels\\offer\\offeruivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewmodels\\offer\\offeruivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\areas\\admin\\controllers\\featuredcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\areas\\admin\\controllers\\featuredcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\models\\offer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\models\\offer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Migrations\\20260104194135_CreateArticleTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MiniProjects\\Migrations\\20260104194135_CreateArticleTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\areas\\admin\\views\\article\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\areas\\admin\\views\\article\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\services\\articleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\services\\articleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\views\\shared\\components\\article\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\views\\shared\\components\\article\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\viewmodels\\articles\\articlevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewmodels\\articles\\articlevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\viewmodels\\articles\\articleuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewmodels\\articles\\articleuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\viewcomponents\\articleviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewcomponents\\articleviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\viewcomponents\\bestsellingviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewcomponents\\bestsellingviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\services\\interfaces\\iarticleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\services\\interfaces\\iarticleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\models\\article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\models\\article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\views\\shared\\components\\bestselling\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\views\\shared\\components\\bestselling\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\views\\shared\\components\\featuredbook\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\views\\shared\\components\\featuredbook\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\views\\shared\\components\\product\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\views\\shared\\components\\product\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\viewmodels\\product\\productimagevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewmodels\\product\\productimagevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\viewcomponents\\productviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewcomponents\\productviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\services\\sliderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\services\\sliderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\models\\slider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\models\\slider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\views\\shared\\components\\brand\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\views\\shared\\components\\brand\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\views\\shared\\components\\slider\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\views\\shared\\components\\slider\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\viewmodels\\product\\productuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewmodels\\product\\productuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\viewmodels\\category\\categoryvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewmodels\\category\\categoryvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\viewmodels\\category\\categoryuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewmodels\\category\\categoryuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\viewmodels\\slidervmvc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewmodels\\slidervmvc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\viewmodels\\brandvmvc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewmodels\\brandvmvc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\services\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\services\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\services\\sliderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\services\\sliderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\viewcomponents\\sliderviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewcomponents\\sliderviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\models\\bestselling.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\models\\bestselling.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\viewmodels\\bestselling\\bestsellinguivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewmodels\\bestselling\\bestsellinguivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\viewcomponents\\brandviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewcomponents\\brandviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\viewcomponents\\featuredbookcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewcomponents\\featuredbookcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\services\\interfaces\\ibestsellingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\services\\interfaces\\ibestsellingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\services\\bestsellingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\services\\bestsellingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\services\\brandservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\services\\brandservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\services\\featuredbookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\services\\featuredbookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\services\\featuredbookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\viewmodels\\featuredbook\\featuredbookuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewmodels\\featuredbook\\featuredbookuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\viewmodels\\slider\\slidervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewmodels\\slider\\slidervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\viewmodels\\brand\\branduivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewmodels\\brand\\branduivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\services\\interfaces\\ibrandservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\services\\interfaces\\ibrandservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\models\\featuredbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\models\\featuredbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\services\\interfaces\\ifeaturedbookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\services\\interfaces\\ifeaturedbookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\models\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\models\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\viewmodels\\slider\\slideruivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewmodels\\slider\\slideruivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\services\\interfaces\\isliderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\services\\interfaces\\isliderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\services\\interfaces\\isliderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\services\\interfaces\\iarticleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\services\\interfaces\\iarticleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\services\\interfaces\\ifeaturedbookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\services\\interfaces\\ifeaturedbookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\areas\\admin\\controllers\\articlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\areas\\admin\\controllers\\articlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\views\\shared\\components\\offer\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\views\\shared\\components\\offer\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\viewcomponents\\offerviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewcomponents\\offerviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\services\\offerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\services\\offerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\services\\interfaces\\iofferservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\services\\interfaces\\iofferservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\viewmodels\\offer\\offeruivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewmodels\\offer\\offeruivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\models\\offer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\models\\offer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\services\\articleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\services\\articleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\views\\shared\\components\\article\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\views\\shared\\components\\article\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\viewmodels\\articles\\articlevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewmodels\\articles\\articlevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\viewmodels\\articles\\articleuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewmodels\\articles\\articleuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\viewcomponents\\articleviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewcomponents\\articleviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\viewcomponents\\bestsellingviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewcomponents\\bestsellingviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\models\\article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\models\\article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\views\\shared\\components\\bestselling\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\views\\shared\\components\\bestselling\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\views\\shared\\components\\featuredbook\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\views\\shared\\components\\featuredbook\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\views\\shared\\components\\product\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\views\\shared\\components\\product\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\viewmodels\\product\\productimagevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewmodels\\product\\productimagevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\viewcomponents\\productviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewcomponents\\productviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\models\\slider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\models\\slider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\views\\shared\\components\\brand\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\views\\shared\\components\\brand\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\views\\shared\\components\\slider\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\views\\shared\\components\\slider\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\viewmodels\\category\\categoryvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewmodels\\category\\categoryvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\viewmodels\\category\\categoryuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewmodels\\category\\categoryuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\viewmodels\\slidervmvc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewmodels\\slidervmvc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\viewmodels\\brandvmvc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewmodels\\brandvmvc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\services\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\services\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\viewcomponents\\sliderviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewcomponents\\sliderviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\models\\bestselling.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\models\\bestselling.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\viewmodels\\bestselling\\bestsellinguivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewmodels\\bestselling\\bestsellinguivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\viewcomponents\\brandviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewcomponents\\brandviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\viewcomponents\\featuredbookcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewcomponents\\featuredbookcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\services\\interfaces\\ibestsellingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\services\\interfaces\\ibestsellingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\services\\bestsellingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\services\\bestsellingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\services\\brandservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\services\\brandservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\viewmodels\\brand\\branduivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewmodels\\brand\\branduivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\services\\interfaces\\ibrandservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\services\\interfaces\\ibrandservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\models\\featuredbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\models\\featuredbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\models\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\models\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\viewmodels\\slider\\slideruivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\viewmodels\\slider\\slideruivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\models\\bookswithoffer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\models\\bookswithoffer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\models\\bookswithoffer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\models\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\models\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\models\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\migrations\\20260104171736_createbestsellingtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\migrations\\20260104171736_createbestsellingtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\migrations\\20260104171736_createbestsellingtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\source\\repos\\miniprojects\\miniprojects\\migrations\\20260104164617_createfeaturedbooktable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\migrations\\20260104164617_createfeaturedbooktable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\migrations\\20260104164617_createfeaturedbooktable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\migrations\\20260104195301_createoffertable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\migrations\\20260104195301_createoffertable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|c:\\users\\acern\\desktop\\miniprojects\\miniprojects\\migrations\\20260104194135_createarticletable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9A0F95-4572-4FFD-81FC-98035FE6B2E4}|MiniProjects\\MiniProjects.csproj|solutionrelative:miniprojects\\migrations\\20260104194135_createarticletable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -282,399 +338,625 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "20260104195301_CreateOfferTable.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Migrations\\20260104195301_CreateOfferTable.cs",
-              "RelativeDocumentMoniker": "MiniProjects\\Migrations\\20260104195301_CreateOfferTable.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Migrations\\20260104195301_CreateOfferTable.cs",
-              "RelativeToolTip": "MiniProjects\\Migrations\\20260104195301_CreateOfferTable.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-04T19:53:01.795Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Default.cshtml",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Views\\Shared\\Components\\Offer\\Default.cshtml",
-              "RelativeDocumentMoniker": "MiniProjects\\Views\\Shared\\Components\\Offer\\Default.cshtml",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Views\\Shared\\Components\\Offer\\Default.cshtml",
-              "RelativeToolTip": "MiniProjects\\Views\\Shared\\Components\\Offer\\Default.cshtml",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAABcAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-04T19:49:45.351Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "OfferViewComponent.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewComponents\\OfferViewComponent.cs",
-              "RelativeDocumentMoniker": "MiniProjects\\ViewComponents\\OfferViewComponent.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewComponents\\OfferViewComponent.cs",
-              "RelativeToolTip": "MiniProjects\\ViewComponents\\OfferViewComponent.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAkwBIAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-04T19:47:34.581Z",
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Views\\Slider\\Index.cshtml",
+              "RelativeDocumentMoniker": "MiniProjects\\Areas\\Admin\\Views\\Slider\\Index.cshtml",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Views\\Slider\\Index.cshtml",
+              "RelativeToolTip": "MiniProjects\\Areas\\Admin\\Views\\Slider\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T10:30:56.383Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "IOfferService.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\Interfaces\\IOfferService.cs",
-              "RelativeDocumentMoniker": "MiniProjects\\Services\\Interfaces\\IOfferService.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\Interfaces\\IOfferService.cs",
-              "RelativeToolTip": "MiniProjects\\Services\\Interfaces\\IOfferService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAZAAAAAAAAAA==",
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "MiniProjects\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-04T19:46:29.118Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "OfferService.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\OfferService.cs",
-              "RelativeDocumentMoniker": "MiniProjects\\Services\\OfferService.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\OfferService.cs",
-              "RelativeToolTip": "MiniProjects\\Services\\OfferService.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAA9wBoAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-04T19:46:16.262Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Program.cs",
-              "RelativeDocumentMoniker": "MiniProjects\\Program.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Program.cs",
-              "RelativeToolTip": "MiniProjects\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA6AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-04T09:40:39.46Z",
+              "WhenOpened": "2026-01-05T09:14:59.056Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Data\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "MiniProjects\\Data\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Data\\AppDbContext.cs",
-              "RelativeToolTip": "MiniProjects\\Data\\AppDbContext.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAA0AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-03T20:29:06.01Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "MiniProjects\\Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "MiniProjects\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAjAAAAAAAAAA==",
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "MiniProjects\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "MiniProjects\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-03T19:31:44.603Z",
+              "WhenOpened": "2026-01-05T09:30:37.125Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "OfferVM.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewModels\\Offer\\OfferVM.cs",
-              "RelativeDocumentMoniker": "MiniProjects\\ViewModels\\Offer\\OfferVM.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewModels\\Offer\\OfferVM.cs",
-              "RelativeToolTip": "MiniProjects\\ViewModels\\Offer\\OfferVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-04T19:48:49.91Z",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "MiniProjects\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "MiniProjects\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T09:34:04.756Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "_ViewImports.cshtml",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Views\\_ViewImports.cshtml",
-              "RelativeDocumentMoniker": "MiniProjects\\Views\\_ViewImports.cshtml",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Views\\_ViewImports.cshtml",
-              "RelativeToolTip": "MiniProjects\\Views\\_ViewImports.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Title": "SliderController.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Controllers\\SliderController.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\Areas\\Admin\\Controllers\\SliderController.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Controllers\\SliderController.cs",
+              "RelativeToolTip": "MiniProjects\\Areas\\Admin\\Controllers\\SliderController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAkwAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T09:26:59.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Views\\Featured\\Index.cshtml",
+              "RelativeDocumentMoniker": "MiniProjects\\Areas\\Admin\\Views\\Featured\\Index.cshtml",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Views\\Featured\\Index.cshtml",
+              "RelativeToolTip": "MiniProjects\\Areas\\Admin\\Views\\Featured\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-03T19:40:52.492Z",
+              "WhenOpened": "2026-01-05T09:36:15.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Views\\Offer\\Index.cshtml",
+              "RelativeDocumentMoniker": "MiniProjects\\Areas\\Admin\\Views\\Offer\\Index.cshtml",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Views\\Offer\\Index.cshtml",
+              "RelativeToolTip": "MiniProjects\\Areas\\Admin\\Views\\Offer\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T09:37:27.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OfferController.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Controllers\\OfferController.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\Areas\\Admin\\Controllers\\OfferController.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Controllers\\OfferController.cs*",
+              "RelativeToolTip": "MiniProjects\\Areas\\Admin\\Controllers\\OfferController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T09:24:21.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "MiniProjects\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "MiniProjects\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T09:35:32.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "MiniProjects\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T09:17:34.119Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "OfferUIVM.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewModels\\Offer\\OfferUIVM.cs",
-              "RelativeDocumentMoniker": "MiniProjects\\ViewModels\\Offer\\OfferUIVM.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewModels\\Offer\\OfferUIVM.cs",
-              "RelativeToolTip": "MiniProjects\\ViewModels\\Offer\\OfferUIVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAqAAAAAAAAAA==",
+              "Title": "FeaturedController.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Controllers\\FeaturedController.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\Areas\\Admin\\Controllers\\FeaturedController.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Controllers\\FeaturedController.cs",
+              "RelativeToolTip": "MiniProjects\\Areas\\Admin\\Controllers\\FeaturedController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-04T19:48:44.272Z",
+              "WhenOpened": "2026-01-05T09:17:56.258Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
-              "Title": "Offer.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Models\\Offer.cs",
-              "RelativeDocumentMoniker": "MiniProjects\\Models\\Offer.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Models\\Offer.cs",
-              "RelativeToolTip": "MiniProjects\\Models\\Offer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-04T19:45:47.127Z",
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MiniProjects\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MiniProjects\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADMBAAAAAAAAAADwvz4BAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T09:32:24.646Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 12,
-              "Title": "20260104194135_CreateArticleTable.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Migrations\\20260104194135_CreateArticleTable.cs",
-              "RelativeDocumentMoniker": "MiniProjects\\Migrations\\20260104194135_CreateArticleTable.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Migrations\\20260104194135_CreateArticleTable.cs",
-              "RelativeToolTip": "MiniProjects\\Migrations\\20260104194135_CreateArticleTable.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-04T19:41:35.3Z",
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Views\\Article\\Index.cshtml",
+              "RelativeDocumentMoniker": "MiniProjects\\Areas\\Admin\\Views\\Article\\Index.cshtml",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Views\\Article\\Index.cshtml",
+              "RelativeToolTip": "MiniProjects\\Areas\\Admin\\Views\\Article\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T09:29:37.886Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 13,
-              "Title": "ArticleService.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\ArticleService.cs",
-              "RelativeDocumentMoniker": "MiniProjects\\Services\\ArticleService.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\ArticleService.cs",
-              "RelativeToolTip": "MiniProjects\\Services\\ArticleService.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAuwAgAAAAwAAAAAAAAAA==",
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\Services\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\CategoryService.cs",
+              "RelativeToolTip": "MiniProjects\\Services\\CategoryService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAMwAoAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-04T19:30:42.804Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "IArticleService.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\Interfaces\\IArticleService.cs",
-              "RelativeDocumentMoniker": "MiniProjects\\Services\\Interfaces\\IArticleService.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\Interfaces\\IArticleService.cs",
-              "RelativeToolTip": "MiniProjects\\Services\\Interfaces\\IArticleService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-04T19:31:25.985Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "ArticleViewComponent.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewComponents\\ArticleViewComponent.cs",
-              "RelativeDocumentMoniker": "MiniProjects\\ViewComponents\\ArticleViewComponent.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewComponents\\ArticleViewComponent.cs",
-              "RelativeToolTip": "MiniProjects\\ViewComponents\\ArticleViewComponent.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-04T19:31:53.195Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "BestSellingViewComponent.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewComponents\\BestSellingViewComponent.cs",
-              "RelativeDocumentMoniker": "MiniProjects\\ViewComponents\\BestSellingViewComponent.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewComponents\\BestSellingViewComponent.cs",
-              "RelativeToolTip": "MiniProjects\\ViewComponents\\BestSellingViewComponent.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-04T17:10:31.447Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "ArticleUIVM.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewModels\\Articles\\ArticleUIVM.cs",
-              "RelativeDocumentMoniker": "MiniProjects\\ViewModels\\Articles\\ArticleUIVM.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewModels\\Articles\\ArticleUIVM.cs",
-              "RelativeToolTip": "MiniProjects\\ViewModels\\Articles\\ArticleUIVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-04T19:32:48.768Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "ArticleVM.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewModels\\Articles\\ArticleVM.cs",
-              "RelativeDocumentMoniker": "MiniProjects\\ViewModels\\Articles\\ArticleVM.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewModels\\Articles\\ArticleVM.cs",
-              "RelativeToolTip": "MiniProjects\\ViewModels\\Articles\\ArticleVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-04T19:32:58.248Z",
+              "WhenOpened": "2026-01-03T20:34:41.612Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 14,
-              "Title": "Default.cshtml",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Views\\Shared\\Components\\Article\\Default.cshtml",
-              "RelativeDocumentMoniker": "MiniProjects\\Views\\Shared\\Components\\Article\\Default.cshtml",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Views\\Shared\\Components\\Article\\Default.cshtml",
-              "RelativeToolTip": "MiniProjects\\Views\\Shared\\Components\\Article\\Default.cshtml",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAAAsAAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-04T19:34:30.322Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "Article.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Models\\Article.cs",
-              "RelativeDocumentMoniker": "MiniProjects\\Models\\Article.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Models\\Article.cs",
-              "RelativeToolTip": "MiniProjects\\Models\\Article.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAIAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-04T19:30:01.421Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
               "Title": "_ViewStart.cshtml",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Views\\_ViewStart.cshtml",
-              "RelativeDocumentMoniker": "MiniProjects\\Views\\_ViewStart.cshtml",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Views\\_ViewStart.cshtml",
-              "RelativeToolTip": "MiniProjects\\Views\\_ViewStart.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "MiniProjects\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "MiniProjects\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-03T21:03:37.571Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-05T09:31:52.615Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "Default.cshtml",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Views\\Shared\\Components\\Product\\Default.cshtml",
-              "RelativeDocumentMoniker": "MiniProjects\\Views\\Shared\\Components\\Product\\Default.cshtml",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Views\\Shared\\Components\\Product\\Default.cshtml",
-              "RelativeToolTip": "MiniProjects\\Views\\Shared\\Components\\Product\\Default.cshtml",
-              "ViewState": "AgIAAJYAAAAAAAAAAAAAAKcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-04T17:49:19.147Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "ProductViewComponent.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewComponents\\ProductViewComponent.cs",
-              "RelativeDocumentMoniker": "MiniProjects\\ViewComponents\\ProductViewComponent.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewComponents\\ProductViewComponent.cs",
-              "RelativeToolTip": "MiniProjects\\ViewComponents\\ProductViewComponent.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-03T20:31:34.133Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "ProductImageVM.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewModels\\Product\\ProductImageVM.cs",
-              "RelativeDocumentMoniker": "MiniProjects\\ViewModels\\Product\\ProductImageVM.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewModels\\Product\\ProductImageVM.cs",
-              "RelativeToolTip": "MiniProjects\\ViewModels\\Product\\ProductImageVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-03T20:26:33.922Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "Default.cshtml",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Views\\Shared\\Components\\FeaturedBook\\Default.cshtml",
-              "RelativeDocumentMoniker": "MiniProjects\\Views\\Shared\\Components\\FeaturedBook\\Default.cshtml",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Views\\Shared\\Components\\FeaturedBook\\Default.cshtml",
-              "RelativeToolTip": "MiniProjects\\Views\\Shared\\Components\\FeaturedBook\\Default.cshtml",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-04T16:41:23.104Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "Default.cshtml",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Views\\Shared\\Components\\BestSelling\\Default.cshtml",
-              "RelativeDocumentMoniker": "MiniProjects\\Views\\Shared\\Components\\BestSelling\\Default.cshtml",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Views\\Shared\\Components\\BestSelling\\Default.cshtml",
-              "RelativeToolTip": "MiniProjects\\Views\\Shared\\Components\\BestSelling\\Default.cshtml",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-04T17:12:27.603Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "ProductService.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\ProductService.cs",
-              "RelativeDocumentMoniker": "MiniProjects\\Services\\ProductService.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\ProductService.cs",
-              "RelativeToolTip": "MiniProjects\\Services\\ProductService.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAwBYAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-03T20:25:06.008Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "ProductUIVM.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewModels\\Product\\ProductUIVM.cs",
-              "RelativeDocumentMoniker": "MiniProjects\\ViewModels\\Product\\ProductUIVM.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewModels\\Product\\ProductUIVM.cs",
-              "RelativeToolTip": "MiniProjects\\ViewModels\\Product\\ProductUIVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-03T20:26:56.842Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 15,
               "Title": "SliderService.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\SliderService.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\SliderService.cs",
               "RelativeDocumentMoniker": "MiniProjects\\Services\\SliderService.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\SliderService.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\SliderService.cs",
               "RelativeToolTip": "MiniProjects\\Services\\SliderService.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAA0wA4AAAAwAAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAqwCQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-03T20:55:20.422Z"
             },
             {
               "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\ProductService.cs",
+              "RelativeToolTip": "MiniProjects\\Services\\ProductService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAmwCEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T20:25:06.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FeaturedBookService.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\FeaturedBookService.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\Services\\FeaturedBookService.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\FeaturedBookService.cs",
+              "RelativeToolTip": "MiniProjects\\Services\\FeaturedBookService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAiwBAAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T16:33:21.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SliderVM.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewModels\\Slider\\SliderVM.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\ViewModels\\Slider\\SliderVM.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewModels\\Slider\\SliderVM.cs",
+              "RelativeToolTip": "MiniProjects\\ViewModels\\Slider\\SliderVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T09:43:15.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ISliderService.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\Interfaces\\ISliderService.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\Services\\Interfaces\\ISliderService.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\Interfaces\\ISliderService.cs",
+              "RelativeToolTip": "MiniProjects\\Services\\Interfaces\\ISliderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T20:55:35.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IArticleService.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\Interfaces\\IArticleService.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\Services\\Interfaces\\IArticleService.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\Interfaces\\IArticleService.cs",
+              "RelativeToolTip": "MiniProjects\\Services\\Interfaces\\IArticleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T19:31:25.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\Services\\Interfaces\\IProductService.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "MiniProjects\\Services\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T20:25:22.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IFeaturedBookService.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\Interfaces\\IFeaturedBookService.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\Services\\Interfaces\\IFeaturedBookService.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\Interfaces\\IFeaturedBookService.cs",
+              "RelativeToolTip": "MiniProjects\\Services\\Interfaces\\IFeaturedBookService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T16:33:35.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Program.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\Program.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Program.cs",
+              "RelativeToolTip": "MiniProjects\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T09:40:39.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ArticleController.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Controllers\\ArticleController.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\Areas\\Admin\\Controllers\\ArticleController.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Areas\\Admin\\Controllers\\ArticleController.cs",
+              "RelativeToolTip": "MiniProjects\\Areas\\Admin\\Controllers\\ArticleController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T09:14:07.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "MiniProjects\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "MiniProjects\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-05T09:12:19.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "20260104195301_CreateOfferTable.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Migrations\\20260104195301_CreateOfferTable.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\Migrations\\20260104195301_CreateOfferTable.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Migrations\\20260104195301_CreateOfferTable.cs",
+              "RelativeToolTip": "MiniProjects\\Migrations\\20260104195301_CreateOfferTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T19:53:01.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Views\\Shared\\Components\\Offer\\Default.cshtml",
+              "RelativeDocumentMoniker": "MiniProjects\\Views\\Shared\\Components\\Offer\\Default.cshtml",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Views\\Shared\\Components\\Offer\\Default.cshtml",
+              "RelativeToolTip": "MiniProjects\\Views\\Shared\\Components\\Offer\\Default.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T19:49:45.351Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 29,
+              "Title": "OfferViewComponent.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewComponents\\OfferViewComponent.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\ViewComponents\\OfferViewComponent.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewComponents\\OfferViewComponent.cs",
+              "RelativeToolTip": "MiniProjects\\ViewComponents\\OfferViewComponent.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAkwBIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T19:47:34.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IOfferService.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\Interfaces\\IOfferService.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\Services\\Interfaces\\IOfferService.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\Interfaces\\IOfferService.cs",
+              "RelativeToolTip": "MiniProjects\\Services\\Interfaces\\IOfferService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T19:46:29.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "OfferService.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\OfferService.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\Services\\OfferService.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\OfferService.cs",
+              "RelativeToolTip": "MiniProjects\\Services\\OfferService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA9wBoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T19:46:16.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "MiniProjects\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T20:29:06.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MiniProjects\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MiniProjects\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAABcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-03T19:31:44.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "MiniProjects\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "MiniProjects\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-03T19:40:52.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "OfferUIVM.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewModels\\Offer\\OfferUIVM.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\ViewModels\\Offer\\OfferUIVM.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewModels\\Offer\\OfferUIVM.cs",
+              "RelativeToolTip": "MiniProjects\\ViewModels\\Offer\\OfferUIVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T19:48:44.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Offer.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Models\\Offer.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\Models\\Offer.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Models\\Offer.cs",
+              "RelativeToolTip": "MiniProjects\\Models\\Offer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T19:45:47.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "20260104194135_CreateArticleTable.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Migrations\\20260104194135_CreateArticleTable.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\Migrations\\20260104194135_CreateArticleTable.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Migrations\\20260104194135_CreateArticleTable.cs",
+              "RelativeToolTip": "MiniProjects\\Migrations\\20260104194135_CreateArticleTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T19:41:35.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ArticleService.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\ArticleService.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\Services\\ArticleService.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\ArticleService.cs",
+              "RelativeToolTip": "MiniProjects\\Services\\ArticleService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwAgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T19:30:42.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ArticleViewComponent.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewComponents\\ArticleViewComponent.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\ViewComponents\\ArticleViewComponent.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewComponents\\ArticleViewComponent.cs",
+              "RelativeToolTip": "MiniProjects\\ViewComponents\\ArticleViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T19:31:53.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "BestSellingViewComponent.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewComponents\\BestSellingViewComponent.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\ViewComponents\\BestSellingViewComponent.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewComponents\\BestSellingViewComponent.cs",
+              "RelativeToolTip": "MiniProjects\\ViewComponents\\BestSellingViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T17:10:31.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ArticleUIVM.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewModels\\Articles\\ArticleUIVM.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\ViewModels\\Articles\\ArticleUIVM.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewModels\\Articles\\ArticleUIVM.cs",
+              "RelativeToolTip": "MiniProjects\\ViewModels\\Articles\\ArticleUIVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T19:32:48.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ArticleVM.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewModels\\Articles\\ArticleVM.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\ViewModels\\Articles\\ArticleVM.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewModels\\Articles\\ArticleVM.cs",
+              "RelativeToolTip": "MiniProjects\\ViewModels\\Articles\\ArticleVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T19:32:58.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Views\\Shared\\Components\\Article\\Default.cshtml",
+              "RelativeDocumentMoniker": "MiniProjects\\Views\\Shared\\Components\\Article\\Default.cshtml",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Views\\Shared\\Components\\Article\\Default.cshtml",
+              "RelativeToolTip": "MiniProjects\\Views\\Shared\\Components\\Article\\Default.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T19:34:30.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Article.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Models\\Article.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\Models\\Article.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Models\\Article.cs",
+              "RelativeToolTip": "MiniProjects\\Models\\Article.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T19:30:01.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "MiniProjects\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "MiniProjects\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-03T21:03:37.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Views\\Shared\\Components\\Product\\Default.cshtml",
+              "RelativeDocumentMoniker": "MiniProjects\\Views\\Shared\\Components\\Product\\Default.cshtml",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Views\\Shared\\Components\\Product\\Default.cshtml",
+              "RelativeToolTip": "MiniProjects\\Views\\Shared\\Components\\Product\\Default.cshtml",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAAAKcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T17:49:19.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ProductViewComponent.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewComponents\\ProductViewComponent.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\ViewComponents\\ProductViewComponent.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewComponents\\ProductViewComponent.cs",
+              "RelativeToolTip": "MiniProjects\\ViewComponents\\ProductViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T20:31:34.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ProductImageVM.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewModels\\Product\\ProductImageVM.cs",
+              "RelativeDocumentMoniker": "MiniProjects\\ViewModels\\Product\\ProductImageVM.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewModels\\Product\\ProductImageVM.cs",
+              "RelativeToolTip": "MiniProjects\\ViewModels\\Product\\ProductImageVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T20:26:33.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Views\\Shared\\Components\\FeaturedBook\\Default.cshtml",
+              "RelativeDocumentMoniker": "MiniProjects\\Views\\Shared\\Components\\FeaturedBook\\Default.cshtml",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Views\\Shared\\Components\\FeaturedBook\\Default.cshtml",
+              "RelativeToolTip": "MiniProjects\\Views\\Shared\\Components\\FeaturedBook\\Default.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T16:41:23.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Views\\Shared\\Components\\BestSelling\\Default.cshtml",
+              "RelativeDocumentMoniker": "MiniProjects\\Views\\Shared\\Components\\BestSelling\\Default.cshtml",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Views\\Shared\\Components\\BestSelling\\Default.cshtml",
+              "RelativeToolTip": "MiniProjects\\Views\\Shared\\Components\\BestSelling\\Default.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T17:12:27.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
               "Title": "Slider.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Models\\Slider.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Models\\Slider.cs",
               "RelativeDocumentMoniker": "MiniProjects\\Models\\Slider.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Models\\Slider.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Models\\Slider.cs",
               "RelativeToolTip": "MiniProjects\\Models\\Slider.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -682,11 +964,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 49,
               "Title": "Default.cshtml",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Views\\Shared\\Components\\Brand\\Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Views\\Shared\\Components\\Brand\\Default.cshtml",
               "RelativeDocumentMoniker": "MiniProjects\\Views\\Shared\\Components\\Brand\\Default.cshtml",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Views\\Shared\\Components\\Brand\\Default.cshtml",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Views\\Shared\\Components\\Brand\\Default.cshtml",
               "RelativeToolTip": "MiniProjects\\Views\\Shared\\Components\\Brand\\Default.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -694,11 +976,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 50,
               "Title": "Default.cshtml",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Views\\Shared\\Components\\Slider\\Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Views\\Shared\\Components\\Slider\\Default.cshtml",
               "RelativeDocumentMoniker": "MiniProjects\\Views\\Shared\\Components\\Slider\\Default.cshtml",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Views\\Shared\\Components\\Slider\\Default.cshtml",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Views\\Shared\\Components\\Slider\\Default.cshtml",
               "RelativeToolTip": "MiniProjects\\Views\\Shared\\Components\\Slider\\Default.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -706,11 +988,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 51,
               "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Controllers\\HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "MiniProjects\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Controllers\\HomeController.cs",
               "RelativeToolTip": "MiniProjects\\Controllers\\HomeController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -718,11 +1000,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 52,
               "Title": "CategoryVM.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewModels\\Category\\CategoryVM.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewModels\\Category\\CategoryVM.cs",
               "RelativeDocumentMoniker": "MiniProjects\\ViewModels\\Category\\CategoryVM.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewModels\\Category\\CategoryVM.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewModels\\Category\\CategoryVM.cs",
               "RelativeToolTip": "MiniProjects\\ViewModels\\Category\\CategoryVM.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -730,11 +1012,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 53,
               "Title": "CategoryUIVM.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewModels\\Category\\CategoryUIVM.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewModels\\Category\\CategoryUIVM.cs",
               "RelativeDocumentMoniker": "MiniProjects\\ViewModels\\Category\\CategoryUIVM.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewModels\\Category\\CategoryUIVM.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewModels\\Category\\CategoryUIVM.cs",
               "RelativeToolTip": "MiniProjects\\ViewModels\\Category\\CategoryUIVM.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -742,11 +1024,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 54,
               "Title": "SliderVMVC.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewModels\\SliderVMVC.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewModels\\SliderVMVC.cs",
               "RelativeDocumentMoniker": "MiniProjects\\ViewModels\\SliderVMVC.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewModels\\SliderVMVC.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewModels\\SliderVMVC.cs",
               "RelativeToolTip": "MiniProjects\\ViewModels\\SliderVMVC.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -754,11 +1036,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 55,
               "Title": "BrandVMVC.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewModels\\BrandVMVC.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewModels\\BrandVMVC.cs",
               "RelativeDocumentMoniker": "MiniProjects\\ViewModels\\BrandVMVC.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewModels\\BrandVMVC.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewModels\\BrandVMVC.cs",
               "RelativeToolTip": "MiniProjects\\ViewModels\\BrandVMVC.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABTAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -766,11 +1048,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 56,
               "Title": "Product.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Models\\Product.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Models\\Product.cs",
               "RelativeDocumentMoniker": "MiniProjects\\Models\\Product.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Models\\Product.cs",
               "RelativeToolTip": "MiniProjects\\Models\\Product.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -778,35 +1060,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
-              "Title": "CategoryService.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\CategoryService.cs",
-              "RelativeDocumentMoniker": "MiniProjects\\Services\\CategoryService.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\CategoryService.cs",
-              "RelativeToolTip": "MiniProjects\\Services\\CategoryService.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBMAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-03T20:34:41.612Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 40,
-              "Title": "IProductService.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\Interfaces\\IProductService.cs",
-              "RelativeDocumentMoniker": "MiniProjects\\Services\\Interfaces\\IProductService.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\Interfaces\\IProductService.cs",
-              "RelativeToolTip": "MiniProjects\\Services\\Interfaces\\IProductService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-03T20:25:22.922Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 57,
               "Title": "ICategoryService.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\Interfaces\\ICategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\Interfaces\\ICategoryService.cs",
               "RelativeDocumentMoniker": "MiniProjects\\Services\\Interfaces\\ICategoryService.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\Interfaces\\ICategoryService.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\Interfaces\\ICategoryService.cs",
               "RelativeToolTip": "MiniProjects\\Services\\Interfaces\\ICategoryService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -814,11 +1072,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 58,
               "Title": "Category.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Models\\Category.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Models\\Category.cs",
               "RelativeDocumentMoniker": "MiniProjects\\Models\\Category.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Models\\Category.cs",
               "RelativeToolTip": "MiniProjects\\Models\\Category.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -826,11 +1084,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 59,
               "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Views\\Shared\\_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "MiniProjects\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Views\\Shared\\_Layout.cshtml",
               "RelativeToolTip": "MiniProjects\\Views\\Shared\\_Layout.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADABAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -838,11 +1096,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 60,
               "Title": "SliderViewComponent.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewComponents\\SliderViewComponent.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewComponents\\SliderViewComponent.cs",
               "RelativeDocumentMoniker": "MiniProjects\\ViewComponents\\SliderViewComponent.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewComponents\\SliderViewComponent.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewComponents\\SliderViewComponent.cs",
               "RelativeToolTip": "MiniProjects\\ViewComponents\\SliderViewComponent.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -850,11 +1108,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 61,
               "Title": "BestSelling.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Models\\BestSelling.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Models\\BestSelling.cs",
               "RelativeDocumentMoniker": "MiniProjects\\Models\\BestSelling.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Models\\BestSelling.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Models\\BestSelling.cs",
               "RelativeToolTip": "MiniProjects\\Models\\BestSelling.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -862,11 +1120,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 62,
               "Title": "BestSellingUIVM.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewModels\\BestSelling\\BestSellingUIVM.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewModels\\BestSelling\\BestSellingUIVM.cs",
               "RelativeDocumentMoniker": "MiniProjects\\ViewModels\\BestSelling\\BestSellingUIVM.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewModels\\BestSelling\\BestSellingUIVM.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewModels\\BestSelling\\BestSellingUIVM.cs",
               "RelativeToolTip": "MiniProjects\\ViewModels\\BestSelling\\BestSellingUIVM.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -874,11 +1132,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 65,
+              "DocumentIndex": 77,
               "Title": "20260104171736_CreateBestSellingTable.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Migrations\\20260104171736_CreateBestSellingTable.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Migrations\\20260104171736_CreateBestSellingTable.cs",
               "RelativeDocumentMoniker": "MiniProjects\\Migrations\\20260104171736_CreateBestSellingTable.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Migrations\\20260104171736_CreateBestSellingTable.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Migrations\\20260104171736_CreateBestSellingTable.cs",
               "RelativeToolTip": "MiniProjects\\Migrations\\20260104171736_CreateBestSellingTable.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -886,11 +1144,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 63,
               "Title": "BrandViewComponent.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewComponents\\BrandViewComponent.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewComponents\\BrandViewComponent.cs",
               "RelativeDocumentMoniker": "MiniProjects\\ViewComponents\\BrandViewComponent.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewComponents\\BrandViewComponent.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewComponents\\BrandViewComponent.cs",
               "RelativeToolTip": "MiniProjects\\ViewComponents\\BrandViewComponent.cs",
               "ViewState": "AgIAAAsAAAAAAAAAAAAAwBUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -898,11 +1156,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 64,
               "Title": "FeaturedBookComponent.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewComponents\\FeaturedBookComponent.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewComponents\\FeaturedBookComponent.cs",
               "RelativeDocumentMoniker": "MiniProjects\\ViewComponents\\FeaturedBookComponent.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewComponents\\FeaturedBookComponent.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewComponents\\FeaturedBookComponent.cs",
               "RelativeToolTip": "MiniProjects\\ViewComponents\\FeaturedBookComponent.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -910,11 +1168,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 66,
               "Title": "BestSellingService.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\BestSellingService.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\BestSellingService.cs",
               "RelativeDocumentMoniker": "MiniProjects\\Services\\BestSellingService.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\BestSellingService.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\BestSellingService.cs",
               "RelativeToolTip": "MiniProjects\\Services\\BestSellingService.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -922,11 +1180,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 67,
               "Title": "BrandService.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\BrandService.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\BrandService.cs",
               "RelativeDocumentMoniker": "MiniProjects\\Services\\BrandService.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\BrandService.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\BrandService.cs",
               "RelativeToolTip": "MiniProjects\\Services\\BrandService.cs",
               "ViewState": "AgIAAAcAAAAAAAAAAAAAABYAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -934,35 +1192,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 52,
-              "Title": "FeaturedBookService.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\FeaturedBookService.cs",
-              "RelativeDocumentMoniker": "MiniProjects\\Services\\FeaturedBookService.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\FeaturedBookService.cs",
-              "RelativeToolTip": "MiniProjects\\Services\\FeaturedBookService.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAkwBoAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-04T16:33:21.019Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 53,
-              "Title": "FeaturedBookUIVM.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewModels\\FeaturedBook\\FeaturedBookUIVM.cs",
-              "RelativeDocumentMoniker": "MiniProjects\\ViewModels\\FeaturedBook\\FeaturedBookUIVM.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewModels\\FeaturedBook\\FeaturedBookUIVM.cs",
-              "RelativeToolTip": "MiniProjects\\ViewModels\\FeaturedBook\\FeaturedBookUIVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-04T16:34:15.139Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 65,
               "Title": "IBestSellingService.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\Interfaces\\IBestSellingService.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\Interfaces\\IBestSellingService.cs",
               "RelativeDocumentMoniker": "MiniProjects\\Services\\Interfaces\\IBestSellingService.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\Interfaces\\IBestSellingService.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\Interfaces\\IBestSellingService.cs",
               "RelativeToolTip": "MiniProjects\\Services\\Interfaces\\IBestSellingService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -970,11 +1204,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
+              "DocumentIndex": 68,
               "Title": "BrandUIVM.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewModels\\Brand\\BrandUIVM.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewModels\\Brand\\BrandUIVM.cs",
               "RelativeDocumentMoniker": "MiniProjects\\ViewModels\\Brand\\BrandUIVM.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewModels\\Brand\\BrandUIVM.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewModels\\Brand\\BrandUIVM.cs",
               "RelativeToolTip": "MiniProjects\\ViewModels\\Brand\\BrandUIVM.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -982,11 +1216,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
+              "DocumentIndex": 69,
               "Title": "IBrandService.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\Interfaces\\IBrandService.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\Interfaces\\IBrandService.cs",
               "RelativeDocumentMoniker": "MiniProjects\\Services\\Interfaces\\IBrandService.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\Interfaces\\IBrandService.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Services\\Interfaces\\IBrandService.cs",
               "RelativeToolTip": "MiniProjects\\Services\\Interfaces\\IBrandService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -994,11 +1228,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 66,
+              "DocumentIndex": 78,
               "Title": "20260104164617_CreateFeaturedBookTable.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Migrations\\20260104164617_CreateFeaturedBookTable.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Migrations\\20260104164617_CreateFeaturedBookTable.cs",
               "RelativeDocumentMoniker": "MiniProjects\\Migrations\\20260104164617_CreateFeaturedBookTable.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Migrations\\20260104164617_CreateFeaturedBookTable.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Migrations\\20260104164617_CreateFeaturedBookTable.cs",
               "RelativeToolTip": "MiniProjects\\Migrations\\20260104164617_CreateFeaturedBookTable.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAABFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -1006,11 +1240,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 56,
+              "DocumentIndex": 70,
               "Title": "FeaturedBook.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Models\\FeaturedBook.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Models\\FeaturedBook.cs",
               "RelativeDocumentMoniker": "MiniProjects\\Models\\FeaturedBook.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Models\\FeaturedBook.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Models\\FeaturedBook.cs",
               "RelativeToolTip": "MiniProjects\\Models\\FeaturedBook.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -1018,23 +1252,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 57,
-              "Title": "IFeaturedBookService.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\Interfaces\\IFeaturedBookService.cs",
-              "RelativeDocumentMoniker": "MiniProjects\\Services\\Interfaces\\IFeaturedBookService.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\Interfaces\\IFeaturedBookService.cs",
-              "RelativeToolTip": "MiniProjects\\Services\\Interfaces\\IFeaturedBookService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA6AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-04T16:33:35.632Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 58,
+              "DocumentIndex": 71,
               "Title": "Brand.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Models\\Brand.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Models\\Brand.cs",
               "RelativeDocumentMoniker": "MiniProjects\\Models\\Brand.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Models\\Brand.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Models\\Brand.cs",
               "RelativeToolTip": "MiniProjects\\Models\\Brand.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -1042,11 +1264,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 59,
+              "DocumentIndex": 72,
               "Title": "SliderUIVM.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewModels\\Slider\\SliderUIVM.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewModels\\Slider\\SliderUIVM.cs",
               "RelativeDocumentMoniker": "MiniProjects\\ViewModels\\Slider\\SliderUIVM.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\ViewModels\\Slider\\SliderUIVM.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\ViewModels\\Slider\\SliderUIVM.cs",
               "RelativeToolTip": "MiniProjects\\ViewModels\\Slider\\SliderUIVM.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -1054,23 +1276,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 60,
-              "Title": "ISliderService.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\Interfaces\\ISliderService.cs",
-              "RelativeDocumentMoniker": "MiniProjects\\Services\\Interfaces\\ISliderService.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Services\\Interfaces\\ISliderService.cs",
-              "RelativeToolTip": "MiniProjects\\Services\\Interfaces\\ISliderService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-03T20:55:35.885Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 61,
+              "DocumentIndex": 73,
               "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\appsettings.json",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\appsettings.json",
               "RelativeDocumentMoniker": "MiniProjects\\appsettings.json",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\appsettings.json",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\appsettings.json",
               "RelativeToolTip": "MiniProjects\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
@@ -1078,11 +1288,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 62,
+              "DocumentIndex": 74,
               "Title": "BooksWithOffer.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Models\\BooksWithOffer.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Models\\BooksWithOffer.cs",
               "RelativeDocumentMoniker": "MiniProjects\\Models\\BooksWithOffer.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Models\\BooksWithOffer.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Models\\BooksWithOffer.cs",
               "RelativeToolTip": "MiniProjects\\Models\\BooksWithOffer.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -1090,11 +1300,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 63,
+              "DocumentIndex": 75,
               "Title": "ProductImage.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Models\\ProductImage.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Models\\ProductImage.cs",
               "RelativeDocumentMoniker": "MiniProjects\\Models\\ProductImage.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Models\\ProductImage.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Models\\ProductImage.cs",
               "RelativeToolTip": "MiniProjects\\Models\\ProductImage.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -1102,11 +1312,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 64,
+              "DocumentIndex": 76,
               "Title": "BaseEntity.cs",
-              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Models\\BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Models\\BaseEntity.cs",
               "RelativeDocumentMoniker": "MiniProjects\\Models\\BaseEntity.cs",
-              "ToolTip": "C:\\Users\\acern\\source\\repos\\MiniProjects\\MiniProjects\\Models\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\MiniProjects\\MiniProjects\\Models\\BaseEntity.cs",
               "RelativeToolTip": "MiniProjects\\Models\\BaseEntity.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

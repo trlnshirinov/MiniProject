@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MiniProjects")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6de6fcdd724d4e7cb30173d1e120865472c25828")]
 [assembly: System.Reflection.AssemblyProductAttribute("MiniProjects")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MiniProjects")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

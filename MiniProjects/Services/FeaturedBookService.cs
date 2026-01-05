@@ -27,5 +27,17 @@ namespace MiniProjects.Services
                 })
                 .ToListAsync();
         }
+        public async Task<IEnumerable<FeaturedBookVM>> GetAllAdminAsync()
+        {
+            IEnumerable<FeaturedBookVM> featureds = await _context.FeaturedBooks
+               .Select(f => new FeaturedBookVM
+               {
+                   Image = f.Image,
+                   BookName = f.Title,
+                   Author = f.Author,
+                   Price = f.Price
+               }).ToListAsync();
+            return featureds;
+        }
     }
 }
